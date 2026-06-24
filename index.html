@@ -1,26 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-<link rel="stylesheet" href="assets/css/style.css"> 
+    <title>Tarjeta ADSO</title>
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
     <div class="card">
-        
-        <img src="assets/img/images.png" alt="" class="card__image">
-        
+        <div class="card__image-container">
+            <img src="assets/img/images.png" alt="Aprendices ADSO" class="card__image">
+            <div class="card__image-overlay"></div>
+        </div>
+
         <div class="card__content">
-            <h1 class="card__content__title">Aprendices ADSO</h1>
-            <p class="card__content__description">los aprendices de ADSO estan al dia?</p>
+            <span class="card__badge">SENA</span>
+            <h1 class="card__title">Contrato de Aprendizaje ADSO</h1>
+            <p class="card__subtitle">Ficha: 2889927 | Jornada: Diurna</p>
+            <p class="card__description">
+                Verificación del estado de cumplimiento del contrato de aprendizaje para los aprendices del programa
+                <strong>Análisis y Desarrollo de Software (ADSO)</strong>. Confirme si el aprendiz se encuentra al día
+                con sus evidencias, proyectos formativos y asistencia.
+            </p>
+        </div>
+
+        <div class="card__actions">
+            <button class="card__button card__button--primary">
+                <span class="card__button-text">Aceptar</span>
+            </button>
+            <button class="card__button card__button--secondary">
+                <span class="card__button-text">Cancelar</span>
+            </button>
         </div>
     </div>
 
-    <div class="card__actions">
-        <button class="card__button">Aceptar</button>
-        <button class="card__button_secondary">Cancelar</button>
-    </div>
 </body>
 </html>
